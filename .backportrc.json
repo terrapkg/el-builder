@@ -1,0 +1,9 @@
+{
+  "repoOwner": "terrapkg",
+  "repoName": "el-builder",
+  "resetAuthor": true,
+  "targetBranchChoices": ["kitten", "el10"],
+  "branchLabelMapping": {
+    "^sync-(.+)$": "$1"
+  }
+}

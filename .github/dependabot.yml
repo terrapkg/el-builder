@@ -4,15 +4,13 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    labels:
+      - "sync-el10"
 
   - package-ecosystem: "docker"
     directory: "/"
     target-branch: "kitten"
     schedule:
       interval: "weekly"
-
-  - package-ecosystem: "github-actions"
-    directory: "/"
-    target-branch: "el10"
-    schedule:
-      interval: "weekly"
+    labels:
+      - "nosync"
