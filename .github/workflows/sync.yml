@@ -13,7 +13,7 @@ jobs:
     name: Backport/sync PR
     runs-on: arc-runner-set
     container:
-      image: quay.io/almalinux/almalinux:latest
+      image: docker.io/library/almalinux:latest
     if: github.event.pull_request.merged
     steps:
       - name: Install dependencies
