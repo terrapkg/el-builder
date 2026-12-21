@@ -44,4 +44,3 @@ wget \
 which \
 xz && \
 dnf clean packages dbcache
->>>>>>> fff2375 (chore(Dockerfile): One dep per line (#69))
