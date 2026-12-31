@@ -6,6 +6,8 @@ updates:
       interval: "weekly"
     labels:
       - "sync-el10"
+    assignees:
+      - "GildedRoach"
 
   - package-ecosystem: "docker"
     directory: "/"
@@ -14,3 +16,5 @@ updates:
       interval: "weekly"
     labels:
       - "nosync"
+    assignees:
+      - "GildedRoach"
